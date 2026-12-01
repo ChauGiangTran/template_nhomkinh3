@@ -6,6 +6,13 @@ export const FALLBACK_TEMPLATE_ID = "6afd11aa99479cdc094402e6";
 export const API_BASE_URL = typeof window !== "undefined" && window.API_BASE_URL ? window.API_BASE_URL : "";
 export const API_RESOURCE_URL = typeof window !== "undefined" && window.API_RESOURCE_URL ? window.API_RESOURCE_URL : "";
 
+export const getTemplateId = () => {
+  if (typeof window !== "undefined" && typeof window.TEMPLATE_ID === "string" && window.TEMPLATE_ID.trim()) {
+    return window.TEMPLATE_ID.trim();
+  }
+  return FALLBACK_TEMPLATE_ID;
+};
+
 export const getApiBaseUrl = () => {
   const raw =
     typeof window !== "undefined" && typeof window.API_BASE_URL === "string"
@@ -286,37 +293,75 @@ export const getClientDataValues = async (keys = [], scope = {}, returnFull = fa
   return results;
 };
 
-/**
- * Xử lý URL ảnh / media resource an toàn
- */
-export const getImageUrl = (value) => {
-  if (!value) return "";
-  if (typeof value === "object") {
-    value = value.resourceData || value.urlData || "";
+const ensureTrailingSlash = (url) => (url.endsWith("/") ? url : `${url}/`);
+
+const resolveResourceBase = () => {
+  const candidates = [];
+  if (typeof window !== "undefined") {
+    candidates.push(
+      window.R2_CLIENT_RESOURCE_URL,
+      window.BASE_RESOURCE_URL,
+      window.API_RESOURCE_URL
+    );
   }
-  if (typeof value !== "string") return "";
+  const env = typeof import.meta !== "undefined" && import.meta.env ? import.meta.env : {};
+  candidates.push(
+    env.VITE_R2_CLIENT_RESOURCE_URL,
+    env.VITE_BASE_RESOURCE_URL,
+    env.VITE_API_RESOURCE_URL
+  );
 
-  value = value.trim();
+  for (const candidate of candidates) {
+    if (typeof candidate === "string" && candidate.trim()) {
+      return ensureTrailingSlash(candidate.trim());
+    }
+  }
+  return "/";
+};
+
+const isBundledAssetPath = (path) => {
+  const activeTemplateId = getTemplateId();
+  return (
+    path.startsWith(`/${activeTemplateId}/`) ||
+    path.startsWith(`/${FALLBACK_TEMPLATE_ID}/`) ||
+    path.startsWith("/src/") ||
+    path.startsWith("/@fs/")
+  );
+};
+
+/**
+ * Resolves a resource path, local mock fallback key, typed resource object, or full URL
+ * according to STORAGE_TEMPLATE.md (R2_CLIENT_RESOURCE_URL -> BASE_RESOURCE_URL -> "/").
+ */
+export function resourceUrl(value) {
   if (!value) return "";
 
-  if (value === "/static/logo_pdteam2.png" || value === "static/logo_pdteam2.png") {
+  let raw = value;
+  if (typeof value === "object" && !Array.isArray(value)) {
+    raw = value.resourceData ?? value.urlData ?? value.url ?? value.src ?? "";
+  }
+
+  if (typeof raw !== "string") return "";
+  const trimmed = raw.trim();
+  if (!trimmed) return "";
+
+  if (trimmed === "/static/logo_pdteam2.png" || trimmed === "static/logo_pdteam2.png") {
     return defaultLogo;
   }
 
-  if (value.startsWith("http://") || value.startsWith("https://") || value.startsWith("data:") || value.startsWith("//")) {
-    return value;
+  if (trimmed === defaultLogo || isBundledAssetPath(trimmed)) {
+    return trimmed;
   }
 
-  if (value.startsWith("/")) {
-    return value;
+  if (/^(https?:)?\/\//i.test(trimmed) || /^data:/i.test(trimmed) || /^blob:/i.test(trimmed)) {
+    return trimmed;
   }
 
-  if (API_RESOURCE_URL) {
-    return `${API_RESOURCE_URL.replace(/\/$/, "")}/${value.replace(/^\//, "")}`;
-  }
+  const base = resolveResourceBase();
+  return `${base}${trimmed.replace(/^\/+/, "")}`;
+}
 
-  return value;
-};
+export const getImageUrl = resourceUrl;
 
 /**
  * Gửi form liên hệ

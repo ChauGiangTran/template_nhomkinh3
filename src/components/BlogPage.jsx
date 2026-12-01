@@ -1,4 +1,5 @@
 import React, { useEffect, useState, useCallback } from "react";
+import { resourceUrl } from "../utils/clientData";
 import {
   ArrowLeft,
   Calendar,
@@ -77,6 +78,8 @@ function BlogDetailSkeleton() {
 }
 
 function PostCard({ post, readMoreLabel }) {
+  const thumbSrc = resourceUrl(post.thumbnail || post.image || "");
+
   return (
     <article className="bg-white rounded-lg border border-brand-200 overflow-hidden shadow-sm hover:shadow-lg hover:border-brand-400 transition-all duration-300 flex flex-col justify-between group">
       <div>
@@ -84,9 +87,9 @@ function PostCard({ post, readMoreLabel }) {
           href={post.path}
           className="block relative aspect-[16/10] overflow-hidden bg-brand-900 focus-visible:ring-2 focus-visible:ring-white"
         >
-          {post.thumbnail ? (
+          {thumbSrc ? (
             <img
-              src={post.thumbnail}
+              src={thumbSrc}
               alt={post.title}
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
               loading="lazy"
@@ -561,10 +564,10 @@ export default function BlogPage({ blogState }) {
               </div>
 
               {/* Cover Thumbnail */}
-              {postDetail.thumbnail && (
+              {resourceUrl(postDetail.thumbnail || postDetail.image || "") && (
                 <div className="rounded-lg overflow-hidden border border-brand-200 mb-6 bg-brand-900">
                   <img
-                    src={postDetail.thumbnail}
+                    src={resourceUrl(postDetail.thumbnail || postDetail.image || "")}
                     alt={postDetail.title}
                     className="w-full max-h-[480px] object-cover"
                     loading="eager"

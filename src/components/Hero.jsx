@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { ChevronRight } from "lucide-react";
-import { getClientDataValues, getImageUrl } from "../utils/clientData";
+import { getClientDataValues, resourceUrl } from "../utils/clientData";
 
 const CheckIcon = () => (
   <svg
@@ -98,7 +98,7 @@ export default function Hero() {
             typeof primaryCtaUrl === "string" && primaryCtaUrl.trim()
               ? primaryCtaUrl
               : prev.primaryCtaUrl,
-          image: getImageUrl(image) || prev.image,
+          image: resourceUrl(image) || prev.image,
           highlights:
             Array.isArray(highlights) && highlights.length ? highlights : prev.highlights,
           stats: Array.isArray(stats) && stats.length ? stats : prev.stats,
@@ -210,7 +210,7 @@ export default function Hero() {
               <div className="p-3 bg-brand-800 rounded-lg border border-brand-700 shadow-xl group-hover:shadow-2xl transition-all duration-500">
                 <div className="relative overflow-hidden rounded bg-brand-950 aspect-[4/3]">
                   <img
-                    src={content.image}
+                    src={resourceUrl(content.image)}
                     alt={content.title}
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
                     loading="eager"

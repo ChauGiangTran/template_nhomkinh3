@@ -1,13 +1,13 @@
 import React, { useState, useEffect } from "react";
 import { ShieldCheck, ArrowUp } from "lucide-react";
-import { getClientDataValues, getImageUrl } from "../utils/clientData";
+import { getClientDataValues, resourceUrl } from "../utils/clientData";
 import logoDefault from "../assets/logo_pdteam2.png";
 
 export default function Footer({ isSubPage = false, pageName = "Home" }) {
   const [content, setContent] = useState({
     companyName: "CÔNG TY TNHH CƠ KHÍ & NHÔM KÍNH PDTEAM",
     brandName: "PDTeam nhôm kính",
-    logo: getImageUrl(logoDefault),
+    logo: logoDefault,
     tagline: "Gia công trực tiếp tại xưởng - Chuẩn kỹ thuật - Bảo hành dài hạn",
     description:
       "Chuyên sản xuất, gia công cơ khí chính xác và lắp đặt cửa nhôm Xingfa nhập khẩu, nhôm Slim nội ngoại thất, vách kính an toàn.",
@@ -81,7 +81,7 @@ export default function Footer({ isSubPage = false, pageName = "Home" }) {
               : prev.companyName,
           brandName:
             typeof brandName === "string" && brandName.trim() ? brandName : prev.brandName,
-          logo: getImageUrl(logo) || prev.logo,
+          logo: resourceUrl(logo) || prev.logo,
           tagline: typeof tagline === "string" && tagline.trim() ? tagline : prev.tagline,
           description:
             typeof description === "string" && description.trim()
@@ -146,7 +146,7 @@ export default function Footer({ isSubPage = false, pageName = "Home" }) {
             <div className="flex items-center gap-3">
               {content.logo ? (
                 <img
-                  src={getImageUrl(content.logo)}
+                  src={resourceUrl(content.logo)}
                   alt={content.brandName}
                   className="w-9 h-9 object-contain rounded bg-brand-800 p-0.5 border border-brand-700"
                 />

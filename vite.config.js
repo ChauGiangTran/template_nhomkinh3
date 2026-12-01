@@ -4,36 +4,36 @@ import { viteStaticCopy } from "vite-plugin-static-copy";
 
 const TEMPLATE_ID = "6afd11aa99479cdc094402e6";
 
-export default defineConfig({
-  base: "/",
+export default defineConfig(({ command }) => ({
+  base: command === "build" ? `/${TEMPLATE_ID}/` : "/",
   plugins: [
     react(),
     viteStaticCopy({
       targets: [
         {
           src: "static/manifest.xml",
-          dest: TEMPLATE_ID,
+          dest: ".",
         },
         {
           src: "static/vite.svg",
-          dest: TEMPLATE_ID,
+          dest: ".",
         },
         {
           src: "static/logo_pdteam2.png",
-          dest: TEMPLATE_ID,
+          dest: ".",
         },
       ],
     }),
   ],
   build: {
     outDir: "dist",
-    assetsDir: `${TEMPLATE_ID}/assets`,
+    assetsDir: "assets",
     rollupOptions: {
       output: {
-        entryFileNames: `${TEMPLATE_ID}/assets/[name].[hash].js`,
-        chunkFileNames: `${TEMPLATE_ID}/assets/[name].[hash].js`,
-        assetFileNames: `${TEMPLATE_ID}/assets/[name].[hash][extname]`,
+        entryFileNames: "assets/[name].[hash].js",
+        chunkFileNames: "assets/[name].[hash].js",
+        assetFileNames: "assets/[name].[hash][extname]",
       },
     },
   },
-});
+}));

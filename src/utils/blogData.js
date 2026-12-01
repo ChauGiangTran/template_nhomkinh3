@@ -3,10 +3,10 @@ import {
   blogApiRequest,
   getClientData,
   getClientDataValues,
-  getImageUrl,
   getPublicKey,
   getTemplateModules,
   getWindowBlogPage,
+  resourceUrl,
 } from "./clientData";
 
 export const DEFAULT_BLOG_LANG = "vi";
@@ -236,6 +236,14 @@ export const buildCategoryTree = (categories = []) => {
   return roots;
 };
 
+const rewriteContentResourceUrls = (html) => {
+  if (typeof html !== "string" || !html) return "";
+  return html.replace(
+    /(\b(?:src|poster)\s*=\s*)(["'])(\/?uploads\/[^"']+)\2/gi,
+    (_, attr, quote, path) => `${attr}${quote}${resourceUrl(path)}${quote}`
+  );
+};
+
 /**
  * Chuẩn hóa 1 bài viết Blog về cấu trúc thống nhất giữa backend & mockdata
  */
@@ -250,16 +258,17 @@ export const normalizePost = (raw, options = {}) => {
   if (!title && !slug && !_id) return null;
 
   const summary = safeString(raw.summary || raw.excerpt);
-  const content = typeof raw.content === "string" ? raw.content : "";
+  const rawContent = typeof raw.content === "string" ? raw.content : "";
   // Chỉ coi là HTML đã làm sạch khi dữ liệu xuất phát từ backend (BLOG_PAGE hoặc get_post_by_slug)
   const isHtmlContent =
     typeof raw.isHtmlContent === "boolean" ? raw.isHtmlContent : Boolean(defaultIsHtml);
+  const content = isHtmlContent ? rewriteContentResourceUrls(rawContent) : rawContent;
 
   const rawPath = safeString(raw.path);
   const path = rawPath || (slug ? `/blog/${slug}` : "/blog");
   const url = safeString(raw.url);
 
-  const thumbnail = getImageUrl(raw.thumbnail || raw.image || "");
+  const thumbnail = resourceUrl(raw.thumbnail || raw.image || "");
   const tags = normalizeTags(raw.tags);
 
   const publishedAt = parseBlogDateToIso(raw.publishedAt || raw.date);

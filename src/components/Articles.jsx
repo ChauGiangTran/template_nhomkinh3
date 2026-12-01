@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from "react";
 import { Calendar, ChevronRight, BookOpen } from "lucide-react";
-import { getClientDataValues, getImageUrl } from "../utils/clientData";
+import { getClientDataValues, resourceUrl } from "../utils/clientData";
 import { getBlogCategories, getPublishedPosts } from "../utils/blogData";
 
 const ALL_CATEGORY_LABEL = "Tất cả";
@@ -247,7 +247,7 @@ export default function Articles() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {displayedArticles.map((article, idx) => {
               const delays = ["delay-100", "delay-200", "delay-300"];
-              const imgSrc = getImageUrl(article.image || article.thumbnail);
+              const imgSrc = resourceUrl(article.image || article.thumbnail);
               const dateLabel = article.date || article.displayDate;
               const postHref = article.path || (article.slug ? `/blog/${article.slug}` : "/blog");
 

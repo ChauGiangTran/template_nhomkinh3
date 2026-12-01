@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { getClientDataValues, getImageUrl } from "../utils/clientData";
+import { getClientDataValues, resourceUrl } from "../utils/clientData";
 
 export default function About() {
   const [content, setContent] = useState({
@@ -60,7 +60,7 @@ export default function About() {
         setContent((prev) => ({
           title: typeof title === "string" && title.trim() ? title : prev.title,
           desc: typeof desc === "string" && desc.trim() ? desc : prev.desc,
-          image: getImageUrl(image) || prev.image,
+          image: resourceUrl(image) || prev.image,
           imageCaption:
             typeof imageCaption === "string" && imageCaption.trim()
               ? imageCaption
@@ -101,7 +101,7 @@ export default function About() {
           <div className="lg:col-span-5 reveal-on-scroll delay-100">
             <div className="relative rounded-lg overflow-hidden border-2 border-brand-200 shadow-md group hover:shadow-xl transition-all duration-500">
               <img
-                src={content.image}
+                src={resourceUrl(content.image)}
                 alt={content.title}
                 className="w-full h-80 lg:h-96 object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
                 loading="lazy"

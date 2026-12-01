@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { Phone, Clock, MapPin, Menu, X, ShieldCheck } from "lucide-react";
-import { getClientDataValues, getImageUrl } from "../utils/clientData";
+import { getClientDataValues, resourceUrl } from "../utils/clientData";
 import logoDefault from "../assets/logo_pdteam2.png";
 
 export default function Header({ onSelectService, isSubPage = false, pageName = "Home" }) {
@@ -8,7 +8,7 @@ export default function Header({ onSelectService, isSubPage = false, pageName = 
   const [content, setContent] = useState({
     brandName: "PDTeam",
     brandSlogan: "Sản xuất & thi công nhôm kính",
-    logo: getImageUrl(logoDefault),
+    logo: logoDefault,
     topbarAddress: "Xưởng sản xuất: KCN Lại Yên, Hoài Đức, Hà Nội",
     hotline: "0988.123.456",
     hotlineLabel: "Hotline kỹ thuật:",
@@ -67,7 +67,7 @@ export default function Header({ onSelectService, isSubPage = false, pageName = 
           brandName: typeof brandName === "string" && brandName.trim() ? brandName : prev.brandName,
           brandSlogan:
             typeof brandSlogan === "string" && brandSlogan.trim() ? brandSlogan : prev.brandSlogan,
-          logo: getImageUrl(logo) || prev.logo,
+          logo: resourceUrl(logo) || prev.logo,
           topbarAddress:
             typeof topbarAddress === "string" && topbarAddress.trim()
               ? topbarAddress
@@ -139,7 +139,7 @@ export default function Header({ onSelectService, isSubPage = false, pageName = 
           {/* Brand Logo */}
           <a href={resolveHref("#hero")} className="flex items-center gap-3 group focus:outline-none">
               <img
-                src={getImageUrl(content.logo)}
+                src={resourceUrl(content.logo)}
                 alt={content.brandName}
                 className="w-10 h-10 object-contain rounded p-0.5 group-hover:border-accent-500 transition-colors shadow-sm"
               />
