@@ -1,0 +1,481 @@
+{
+  "pages": [
+    {
+      "page_name": "Home",
+      "path": "/",
+      "layouts": [
+        {
+          "layout_name": "Header",
+          "data_fields": [
+            { "key": "header_brand_name", "valueType": 0, "stringData": "PDTeam" },
+            { "key": "header_brand_slogan", "valueType": 0, "stringData": "Sản xuất & thi công nhôm kính" },
+            { "key": "header_logo", "valueType": 4, "resourceData": "" },
+            { "key": "header_topbar_address", "valueType": 0, "stringData": "Xưởng sản xuất: KCN Lại Yên, Hoài Đức, Hà Nội" },
+            { "key": "header_work_hours", "valueType": 0, "stringData": "7:30 - 18:30 (T2 - CN)" },
+            { "key": "header_hotline", "valueType": 0, "stringData": "0988.123.456" },
+            { "key": "header_hotline_label", "valueType": 0, "stringData": "Hotline kỹ thuật:" },
+            { "key": "header_consult_label", "valueType": 0, "stringData": "Tư vấn miễn phí" },
+            { "key": "header_call_label", "valueType": 0, "stringData": "Gọi tư vấn:" },
+            {
+              "key": "header_nav_links",
+              "valueType": 9,
+              "arrayObject": [
+                {
+                  "label": { "valueType": 0, "stringData": "Trang chủ" },
+                  "url": { "valueType": 3, "urlData": "#hero" }
+                },
+                {
+                  "label": { "valueType": 0, "stringData": "Về PDTeam" },
+                  "url": { "valueType": 3, "urlData": "#about" }
+                },
+                {
+                  "label": { "valueType": 0, "stringData": "Bài viết" },
+                  "url": { "valueType": 3, "urlData": "#articles" }
+                },
+                {
+                  "label": { "valueType": 0, "stringData": "Liên hệ" },
+                  "url": { "valueType": 3, "urlData": "#contact" }
+                }
+              ]
+            },
+            { "key": "header_cta_text", "valueType": 0, "stringData": "Nhận báo giá ngay" },
+            { "key": "header_cta_url", "valueType": 3, "urlData": "#contact" }
+          ]
+        },
+        {
+          "layout_name": "Hero",
+          "data_fields": [
+            { "key": "hero_badge", "valueType": 0, "stringData": "Chuẩn kỹ thuật CNC" },
+            { "key": "hero_title", "valueType": 0, "stringData": "Sản xuất & lắp đặt cửa nhôm kính chuẩn kỹ thuật" },
+            { "key": "hero_subtitle", "valueType": 0, "stringData": "PDTeam chuyên gia công trực tiếp tại xưởng cửa nhôm Xingfa nhập khẩu, nhôm Slim siêu mỏng, kính an toàn phôi Việt Nhật cùng phụ kiện Kinlong, Cmech chính hãng 100%." },
+            { "key": "hero_primary_cta_text", "valueType": 0, "stringData": "Nhận báo giá nhanh" },
+            { "key": "hero_primary_cta_url", "valueType": 3, "urlData": "#contact" },
+            { "key": "hero_image", "valueType": 4, "resourceData": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80" },
+            {
+              "key": "hero_highlights",
+              "valueType": 7,
+              "arrayString": [
+                "100% nhôm Xingfa tem đỏ Quảng Đông",
+                "Kính dán an toàn & cường lực Hải Long",
+                "Ép góc kỹ thuật số ke dày + keo Soudal Bỉ",
+                "Báo giá trọn gói bóc tách, không phát sinh"
+              ]
+            },
+            {
+              "key": "hero_stats",
+              "valueType": 9,
+              "arrayObject": [
+                {
+                  "number": { "valueType": 0, "stringData": "10+" },
+                  "label": { "valueType": 0, "stringData": "Năm kinh nghiệm" },
+                  "description": { "valueType": 0, "stringData": "Sản xuất và lắp đặt cơ khí nhôm kính" }
+                },
+                {
+                  "number": { "valueType": 0, "stringData": "1.500+" },
+                  "label": { "valueType": 0, "stringData": "Công trình hoàn thành" },
+                  "description": { "valueType": 0, "stringData": "Nhà phố, biệt thự, văn phòng, shophouse" }
+                },
+                {
+                  "number": { "valueType": 0, "stringData": "10 Năm" },
+                  "label": { "valueType": 0, "stringData": "Bảo hành profile nhôm" },
+                  "description": { "valueType": 0, "stringData": "Cam kết độ bền màu sơn tĩnh điện" }
+                },
+                {
+                  "number": { "valueType": 0, "stringData": "24 Giờ" },
+                  "label": { "valueType": 0, "stringData": "Khảo sát tận nơi" },
+                  "description": { "valueType": 0, "stringData": "Đo đạc và tư vấn quy cách miễn phí" }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "layout_name": "About",
+          "data_fields": [
+            { "key": "about_title", "valueType": 0, "stringData": "Tận tâm từ bản vẽ kỹ thuật đến từng mối ép góc" },
+            { "key": "about_desc", "valueType": 0, "stringData": "PDTeam sở hữu xưởng sản xuất quy mô với dây chuyền máy cắt 2 đầu CNC, máy ép góc kỹ thuật số thủy lực và máy phay ổ khóa tự động. Từng bộ cửa xuất xưởng đều đạt chuẩn kín khít, chịu áp lực gió lớn và không bao giờ xệ cánh." },
+            { "key": "about_image", "valueType": 4, "resourceData": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1000&q=80" },
+            { "key": "about_image_caption", "valueType": 0, "stringData": "Ép góc bằng ke nhôm đúc nguyên khối dày 4.0mm + bơm keo liên kết chuyên dụng 100%." },
+            {
+              "key": "about_highlights",
+              "valueType": 9,
+              "arrayObject": [
+                {
+                  "title": { "valueType": 0, "stringData": "Xưởng sản xuất trực tiếp 1.200m²" },
+                  "desc": { "valueType": 0, "stringData": "Chủ động 100% tiến độ thi công, giá xuất xưởng tốt nhất không qua thương mại trung gian." },
+                  "badge": { "valueType": 0, "stringData": "Quy mô lớn" }
+                },
+                {
+                  "title": { "valueType": 0, "stringData": "Thợ tay nghề bậc cao trên 8 năm" },
+                  "desc": { "valueType": 0, "stringData": "Kỹ thuật ép góc kín khít, đường bắn keo silicone trung tính phẳng mịn không lem nhem." },
+                  "badge": { "valueType": 0, "stringData": "Tay nghề cao" }
+                },
+                {
+                  "title": { "valueType": 0, "stringData": "Vật tư chính hãng có CO - CQ" },
+                  "desc": { "valueType": 0, "stringData": "Nhôm Xingfa Quảng Đông tem đỏ nhập khẩu, phụ kiện Kinlong, Cmech, Sigico đồng bộ chuẩn." },
+                  "badge": { "valueType": 0, "stringData": "Chính hãng" }
+                },
+                {
+                  "title": { "valueType": 0, "stringData": "Bảo hành tận nơi trong vòng 24h" },
+                  "desc": { "valueType": 0, "stringData": "Hỗ trợ căn chỉnh phụ kiện, bảo trì định kỳ trọn đời cửa, cam kết đồng hành lâu dài." },
+                  "badge": { "valueType": 0, "stringData": "An tâm tuyệt đối" }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "layout_name": "Articles",
+          "data_fields": [
+            { "key": "articles_title", "valueType": 0, "stringData": "Kinh nghiệm & báo giá cửa nhôm kính" },
+            { "key": "articles_subtitle", "valueType": 0, "stringData": "Những lưu ý thực tế từ thợ xưởng giúp bạn chọn đúng sản phẩm, tránh hàng giả và tối ưu ngân sách xây nhà." },
+            { "key": "articles_view_all_text", "valueType": 0, "stringData": "Xem tất cả bài viết" },
+            { "key": "articles_empty_text", "valueType": 0, "stringData": "Chưa có bài viết nào trong danh mục này." },
+            { "key": "articles_read_more_text", "valueType": 0, "stringData": "Đọc chi tiết" },
+            {
+              "key": "articles_categories",
+              "valueType": 7,
+              "arrayString": [
+                "Tất cả",
+                "Báo giá",
+                "Kinh nghiệm",
+                "Kỹ thuật",
+                "Tư vấn"
+              ]
+            },
+            {
+              "key": "articles_items",
+              "valueType": 9,
+              "arrayObject": [
+                {
+                  "id": { "valueType": 0, "stringData": "post-01" },
+                  "title": { "valueType": 0, "stringData": "Báo giá cửa nhôm Xingfa nhập khẩu chính hãng mới nhất 2026" },
+                  "slug": { "valueType": 0, "stringData": "bao-gia-cua-nhom-xingfa-chinh-hang-2026" },
+                  "category": { "valueType": 0, "stringData": "Báo giá" },
+                  "summary": { "valueType": 0, "stringData": "Tổng hợp bảng đơn giá gia công hoàn thiện cửa đi, cửa sổ nhôm Xingfa hệ 55, hệ 93 kèm phụ kiện Kinlong đồng bộ, không phát sinh chi phí." },
+                  "content": { "valueType": 0, "stringData": "Khi dự toán xây nhà, chi phí cửa nhôm kính thường chiếm từ 6% - 10% tổng ngân sách xây thô và hoàn thiện. Giá cửa nhôm Xingfa phụ thuộc vào: 1) Quy cách mở (cửa mở quay hay mở trượt lùa), 2) Loại kính đi kèm (kính dán an toàn 8.38mm phôi Việt Nhật hay kính hộp cách âm), 3) Bộ phụ kiện đi kèm (Kinlong tiêu chuẩn hay Cmech/Roto cao cấp). Đơn giá thi công trọn gói tại xưởng PDTeam dao động từ 1.850.000đ - 2.550.000đ/m² đã bao gồm vận chuyển và công lắp đặt hoàn thiện tại công trình." },
+                  "date": { "valueType": 0, "stringData": "15/10/2026" },
+                  "readTime": { "valueType": 0, "stringData": "5 phút đọc" },
+                  "tags": { "valueType": 7, "arrayString": ["Báo giá", "Xingfa", "Nhôm kính"] },
+                  "image": { "valueType": 4, "resourceData": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=600&q=80" }
+                },
+                {
+                  "id": { "valueType": 0, "stringData": "post-02" },
+                  "title": { "valueType": 0, "stringData": "Cách phân biệt nhôm Xingfa tem đỏ Quảng Đông thật và giả chuẩn 100%" },
+                  "slug": { "valueType": 0, "stringData": "phan-biet-nhom-xingfa-tem-do-that-gia" },
+                  "category": { "valueType": 0, "stringData": "Kinh nghiệm" },
+                  "summary": { "valueType": 0, "stringData": "3 dấu hiệu nhận biết nhôm Xingfa chính hãng qua tem quét mã QR, ánh kim crom trong khoang nhôm và độ dày tiêu chuẩn 2.0mm." },
+                  "content": { "valueType": 0, "stringData": "Hiện nay trên thị trường có rất nhiều cơ sở làm nhôm nhái tem đỏ với độ dày chỉ từ 1.2mm - 1.4mm nhưng dán tem như nhôm dày 2.0mm. Để nhận biết chính xác: Thứ nhất, bề mặt tem chính hãng in chữ sắc nét, quét mã QR dẫn về trang chủ Xingfa Guangdong. Thứ hai, bên trong khoang nhôm chính hãng có ánh kim 7 màu của lớp mạ crom chống oxy hóa. Thứ ba, dùng thước kẹp điện tử đo đúng độ dày thanh nhôm: cửa đi 2.0mm, cửa sổ 1.4mm." },
+                  "date": { "valueType": 0, "stringData": "08/10/2026" },
+                  "readTime": { "valueType": 0, "stringData": "4 phút đọc" },
+                  "tags": { "valueType": 7, "arrayString": ["Kinh nghiệm", "Phân biệt thật giả"] },
+                  "image": { "valueType": 4, "resourceData": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80" }
+                },
+                {
+                  "id": { "valueType": 0, "stringData": "post-03" },
+                  "title": { "valueType": 0, "stringData": "So sánh cửa nhôm Slim siêu mỏng và cửa trượt quay: Nên chọn loại nào?" },
+                  "slug": { "valueType": 0, "stringData": "so-sanh-cua-nhom-slim-va-truot-quay" },
+                  "category": { "valueType": 0, "stringData": "Tư vấn" },
+                  "summary": { "valueType": 0, "stringData": "Phân tích ưu nhược điểm giữa hệ Slim tinh giản tối tân và hệ trượt quay mở thoáng 100% diện tích mặt tiền." },
+                  "content": { "valueType": 0, "stringData": "Cửa nhôm Slim phù hợp cho các không gian hiện đại, ngăn phòng khách với phòng bếp, cửa lùa ban công chung cư hoặc căn hộ duplex cần vẻ đẹp thanh thoát nhẹ nhàng. Trong khi đó, cửa trượt quay 4 cánh là giải pháp tối ưu cho cửa chính nhà phố: vừa đẩy lùa gọn sang 2 bên khi cần lối đi nhỏ, vừa mở quay hết 4 cánh khi cần đón xe hơi vào nhà mà không hề vướng ray sàn dưới chân." },
+                  "date": { "valueType": 0, "stringData": "28/09/2026" },
+                  "readTime": { "valueType": 0, "stringData": "6 phút đọc" },
+                  "tags": { "valueType": 7, "arrayString": ["Cửa Slim", "Trượt quay", "So sánh"] },
+                  "image": { "valueType": 4, "resourceData": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80" }
+                },
+                {
+                  "id": { "valueType": 0, "stringData": "post-04" },
+                  "title": { "valueType": 0, "stringData": "Tầm quan trọng của keo silicone trung tính và gioăng EPDM chống ngấm nước" },
+                  "slug": { "valueType": 0, "stringData": "keo-silicone-gioang-epdm-chong-ngam-nuoc" },
+                  "category": { "valueType": 0, "stringData": "Kỹ thuật" },
+                  "summary": { "valueType": 0, "stringData": "Tại sao cửa nhôm tốt vẫn bị rò rỉ nước mưa nếu dùng sai loại keo axit rẻ tiền hoặc gioăng cao su tái chế kém đàn hồi?" },
+                  "content": { "valueType": 0, "stringData": "Nhiều gia chủ chỉ quan tâm đến thương hiệu nhôm mà quên mất rằng phụ gia kết nối mới là yếu tố quyết định khả năng chống dột. Tại PDTeam, 100% mối nối được bơm keo ép góc chuyên dụng, gioăng cao su EPDM 2 thành phần đàn hồi cao và đường bắn silicone viền ngoài sử dụng silicone trung tính Dow Corning hoặc Soudal, chống tia cực tím và không bị lão hóa bong tróc sau nhiều mùa mưa bão." },
+                  "date": { "valueType": 0, "stringData": "12/09/2026" },
+                  "readTime": { "valueType": 0, "stringData": "4 phút đọc" },
+                  "tags": { "valueType": 7, "arrayString": ["Kỹ thuật thi công", "Chống thấm"] },
+                  "image": { "valueType": 4, "resourceData": "https://images.unsplash.com/photo-1509644851169-2acc08aa25b5?auto=format&fit=crop&w=600&q=80" }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "layout_name": "Contact",
+          "data_fields": [
+            { "key": "contact_title", "valueType": 0, "stringData": "Liên hệ ngay để nhận dự toán chi tiết" },
+            { "key": "contact_subtitle", "valueType": 0, "stringData": "Đội ngũ kỹ thuật PDTeam sẵn sàng có mặt tại công trình trong vòng 24h để đo đạc và tư vấn giải pháp tối ưu chi phí." },
+            { "key": "contact_info_title", "valueType": 0, "stringData": "Thông tin xưởng & văn phòng PDTeam" },
+            { "key": "contact_info_desc", "valueType": 0, "stringData": "Quý khách có thể trực tiếp ghé thăm xưởng sản xuất để kiểm tra mẫu góc nhôm, máy móc gia công và chất lượng đường bắn keo ép góc trước khi ký kết hợp đồng." },
+            { "key": "contact_workshop_label", "valueType": 0, "stringData": "Xưởng gia công cơ khí" },
+            { "key": "contact_showroom_label", "valueType": 0, "stringData": "Showroom trưng bày mẫu" },
+            { "key": "contact_hotline_label", "valueType": 0, "stringData": "Hotline kỹ thuật (24/7)" },
+            { "key": "contact_email_label", "valueType": 0, "stringData": "Email tiếp nhận bản vẽ" },
+            { "key": "contact_work_hours_label", "valueType": 0, "stringData": "Giờ làm việc" },
+            { "key": "contact_hotline", "valueType": 0, "stringData": "0988.123.456" },
+            { "key": "contact_zalo", "valueType": 0, "stringData": "0988.123.456" },
+            { "key": "contact_email", "valueType": 0, "stringData": "cuanhomkinh.pdteam@gmail.com" },
+            { "key": "contact_address_workshop", "valueType": 0, "stringData": "KCN Lại Yên, Hoài Đức, Hà Nội" },
+            { "key": "contact_address_showroom", "valueType": 0, "stringData": "Số 48 Đường Lê Văn Lương, Cầu Giấy, Hà Nội" },
+            { "key": "contact_work_hours", "valueType": 0, "stringData": "07:30 - 18:30 (Thứ 2 đến Chủ Nhật)" },
+            { "key": "contact_guarantee_text", "valueType": 0, "stringData": "Cam kết bảo hành 10 năm profile nhôm chính hãng, xử lý bảo trì trong 24h kể từ khi nhận phản hồi." },
+            { "key": "contact_form_title", "valueType": 0, "stringData": "Gửi yêu cầu tư vấn & nhận báo giá" },
+            { "key": "contact_form_subtitle", "valueType": 0, "stringData": "Vui lòng điền thông tin bên dưới, kỹ sư PDTeam sẽ liên hệ tư vấn giải pháp và báo giá chi tiết trong 30 phút." },
+            { "key": "contact_success_title", "valueType": 0, "stringData": "Gửi yêu cầu thành công!" },
+            { "key": "contact_success_message", "valueType": 0, "stringData": "Cảm ơn quý khách. Kỹ sư PDTeam đã tiếp nhận thông tin và sẽ gọi lại cho quý khách trong thời gian sớm nhất." },
+            {
+              "key": "contact_service_options",
+              "valueType": 7,
+              "arrayString": [
+                "Cửa nhôm Xingfa nhập khẩu hệ 55 (mở quay / lùa)",
+                "Cửa nhôm Slim siêu mỏng Panorama (nội & ngoại thất)",
+                "Cửa trượt quay 4 cánh thông minh (không ray dưới)",
+                "Vách kính mặt dựng, lan can & cabin kính cường lực",
+                "Trọn gói cửa cho toàn bộ nhà phố / biệt thự"
+              ]
+            },
+            { "key": "contact_submit_text", "valueType": 0, "stringData": "Gửi yêu cầu báo giá & khảo sát" },
+            { "key": "contact_submitting_text", "valueType": 0, "stringData": "Đang gửi yêu cầu..." },
+            { "key": "contact_privacy_note", "valueType": 0, "stringData": "PDTeam cam kết bảo mật tuyệt đối thông tin khách hàng. Không gọi làm phiền ngoài giờ hành chính." },
+            { "key": "contact_error_generic", "valueType": 0, "stringData": "Không thể gửi thông tin liên hệ lúc này. Vui lòng gọi trực tiếp hotline để được hỗ trợ ngay." },
+            { "key": "contact_error_missing_key", "valueType": 0, "stringData": "Chưa có cấu hình gửi liên hệ (thiếu PUBLIC_KEY). Vui lòng liên hệ trực tiếp qua hotline." },
+            { "key": "contact_mock_title", "valueType": 0, "stringData": "Chế độ xem trước template" },
+            { "key": "contact_mock_notice", "valueType": 0, "stringData": "Đang ở chế độ xem trước template (chưa gắn PUBLIC_KEY backend). Dữ liệu đã được kiểm tra hợp lệ." },
+            {
+              "key": "contact_validation_messages",
+              "valueType": 5,
+              "objectData": {
+                "fullNameRequired": { "valueType": 0, "stringData": "Vui lòng nhập họ và tên của bạn" },
+                "fullNameMin": { "valueType": 0, "stringData": "Họ và tên quá ngắn" },
+                "fullNameMax": { "valueType": 0, "stringData": "Họ và tên quá dài (tối đa 120 ký tự)" },
+                "contactRequired": { "valueType": 0, "stringData": "Vui lòng nhập số điện thoại hoặc email liên hệ" },
+                "phoneRequired": { "valueType": 0, "stringData": "Vui lòng nhập số điện thoại hoặc Zalo" },
+                "phoneInvalid": { "valueType": 0, "stringData": "Số điện thoại không đúng định dạng (VD: 0988123456)" },
+                "emailRequired": { "valueType": 0, "stringData": "Vui lòng nhập địa chỉ email" },
+                "emailInvalid": { "valueType": 0, "stringData": "Địa chỉ email không đúng định dạng" },
+                "addressRequired": { "valueType": 0, "stringData": "Vui lòng nhập địa chỉ hoặc khu vực công trình" },
+                "addressMax": { "valueType": 0, "stringData": "Địa chỉ quá dài (tối đa 300 ký tự)" },
+                "noteRequired": { "valueType": 0, "stringData": "Vui lòng nhập nội dung hoặc nhu cầu tư vấn" },
+                "noteMax": { "valueType": 0, "stringData": "Nội dung ghi chú quá dài (tối đa 2000 ký tự)" }
+              }
+            },
+            {
+              "key": "contact_form_fields",
+              "valueType": 9,
+              "arrayObject": [
+                {
+                  "name": { "valueType": 0, "stringData": "fullName" },
+                  "label": { "valueType": 0, "stringData": "Họ và tên của bạn" },
+                  "placeholder": { "valueType": 0, "stringData": "Ví dụ: Anh Tuấn" },
+                  "input_type": { "valueType": 0, "stringData": "text" }
+                },
+                {
+                  "name": { "valueType": 0, "stringData": "phone" },
+                  "label": { "valueType": 0, "stringData": "Số điện thoại / Zalo" },
+                  "placeholder": { "valueType": 0, "stringData": "Ví dụ: 0988123456" },
+                  "input_type": { "valueType": 0, "stringData": "tel" }
+                },
+                {
+                  "name": { "valueType": 0, "stringData": "address" },
+                  "label": { "valueType": 0, "stringData": "Địa chỉ / Khu vực công trình" },
+                  "placeholder": { "valueType": 0, "stringData": "Ví dụ: Hà Đông, Hà Nội (hoặc tên dự án/khu đô thị)" },
+                  "input_type": { "valueType": 0, "stringData": "text" }
+                },
+                {
+                  "name": { "valueType": 0, "stringData": "serviceType" },
+                  "label": { "valueType": 0, "stringData": "Hạng mục cửa nhôm kính quan tâm" },
+                  "placeholder": { "valueType": 0, "stringData": "Chọn hạng mục nhôm kính" },
+                  "input_type": { "valueType": 0, "stringData": "select" }
+                },
+                {
+                  "name": { "valueType": 0, "stringData": "note" },
+                  "label": { "valueType": 0, "stringData": "Kích thước dự kiến hoặc ghi chú nhu cầu" },
+                  "placeholder": { "valueType": 0, "stringData": "Ví dụ: Cần làm 1 bộ cửa 4 cánh mặt tiền rộng 3.2m cao 2.8m, 4 bộ cửa phòng ngủ và vách kính phòng tắm..." },
+                  "input_type": { "valueType": 0, "stringData": "textarea" }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "layout_name": "Footer",
+          "data_fields": [
+            { "key": "footer_company_name", "valueType": 0, "stringData": "CÔNG TY TNHH CƠ KHÍ & NHÔM KÍNH PDTEAM" },
+            { "key": "footer_brand_name", "valueType": 0, "stringData": "PDTeam nhôm kính" },
+            { "key": "footer_logo", "valueType": 4, "resourceData": "" },
+            { "key": "footer_tagline", "valueType": 0, "stringData": "Gia công trực tiếp tại xưởng - Chuẩn kỹ thuật - Bảo hành dài hạn" },
+            { "key": "footer_description", "valueType": 0, "stringData": "Chuyên sản xuất, gia công cơ khí chính xác và lắp đặt cửa nhôm Xingfa nhập khẩu, nhôm Slim nội ngoại thất, vách kính an toàn." },
+            { "key": "footer_tax_id", "valueType": 0, "stringData": "Mã số thuế: 0109876543 do Sở Kế hoạch & Đầu tư Hà Nội cấp" },
+            { "key": "footer_copyright", "valueType": 0, "stringData": "© 2026 PDTeam. Tất cả các quyền được bảo lưu." },
+            { "key": "footer_nav_title", "valueType": 0, "stringData": "Danh mục" },
+            {
+              "key": "footer_nav_links",
+              "valueType": 9,
+              "arrayObject": [
+                {
+                  "label": { "valueType": 0, "stringData": "Trang chủ" },
+                  "url": { "valueType": 3, "urlData": "#hero" }
+                },
+                {
+                  "label": { "valueType": 0, "stringData": "Giới thiệu" },
+                  "url": { "valueType": 3, "urlData": "#about" }
+                },
+                {
+                  "label": { "valueType": 0, "stringData": "Bài viết" },
+                  "url": { "valueType": 3, "urlData": "#articles" }
+                },
+                {
+                  "label": { "valueType": 0, "stringData": "Liên hệ" },
+                  "url": { "valueType": 3, "urlData": "#contact" }
+                }
+              ]
+            },
+            { "key": "footer_commitments_title", "valueType": 0, "stringData": "Cam kết dịch vụ" },
+            {
+              "key": "footer_commitments",
+              "valueType": 7,
+              "arrayString": [
+                "Bảo hành 10 năm profile nhôm chính hãng",
+                "Phụ kiện Kinlong, Cmech đồng bộ 100%",
+                "Đo đạc & lên bản vẽ 3D miễn phí tận nhà",
+                "Bảo trì, căn chỉnh phụ kiện định kỳ"
+              ]
+            },
+            { "key": "footer_cta_text", "valueType": 0, "stringData": "Gửi bản vẽ báo giá ngay" },
+            { "key": "footer_cta_url", "valueType": 3, "urlData": "#contact" },
+            { "key": "footer_bottom_note", "valueType": 0, "stringData": "Thiết kế theo chuẩn kỹ thuật PDTeam" }
+          ]
+        },
+        {
+          "layout_name": "FloatingContact",
+          "data_fields": [
+            { "key": "floating_hotline", "valueType": 0, "stringData": "0988.123.456" },
+            { "key": "floating_zalo", "valueType": 0, "stringData": "0988.123.456" },
+            { "key": "floating_zalo_label", "valueType": 0, "stringData": "Chat Zalo" },
+            { "key": "floating_hotline_label", "valueType": 0, "stringData": "0988.123.456" },
+            { "key": "floating_show", "valueType": 2, "booleanData": true }
+          ]
+        }
+      ]
+    },
+    {
+      "page_name": "Blog",
+      "path": "/blog",
+      "layouts": [
+        {
+          "layout_name": "Blog",
+          "data_fields": [
+            {
+              "key": "blog_settings",
+              "valueType": 5,
+              "objectData": {
+                "defaultLang": { "valueType": 0, "stringData": "vi" },
+                "postsPerPage": { "valueType": 1, "numberData": 6 }
+              }
+            },
+            { "key": "blog_title", "valueType": 0, "stringData": "Kiến thức & báo giá cửa nhôm kính" },
+            { "key": "blog_subtitle", "valueType": 0, "stringData": "Tổng hợp kinh nghiệm thi công, cách nhận biết vật tư chính hãng và bảng giá cửa nhôm kính cập nhật mới nhất." },
+            { "key": "blog_breadcrumb_home_label", "valueType": 0, "stringData": "Trang chủ" },
+            { "key": "blog_breadcrumb_blog_label", "valueType": 0, "stringData": "Blog" },
+            { "key": "blog_all_categories_label", "valueType": 0, "stringData": "Tất cả bài viết" },
+            { "key": "blog_search_placeholder", "valueType": 0, "stringData": "Tìm kiếm bài viết kỹ thuật, báo giá..." },
+            { "key": "blog_search_button_label", "valueType": 0, "stringData": "Tìm kiếm" },
+            { "key": "blog_search_result_prefix", "valueType": 0, "stringData": "Kết quả tìm kiếm cho:" },
+            { "key": "blog_search_clear_label", "valueType": 0, "stringData": "Xóa bộ lọc tìm kiếm" },
+            { "key": "blog_empty_text", "valueType": 0, "stringData": "Hiện chưa có bài viết nào được đăng tải." },
+            { "key": "blog_category_empty_text", "valueType": 0, "stringData": "Chưa có bài viết nào trong danh mục này." },
+            { "key": "blog_search_empty_text", "valueType": 0, "stringData": "Không tìm thấy bài viết phù hợp với từ khóa của bạn." },
+            { "key": "blog_error_text", "valueType": 0, "stringData": "Không thể tải dữ liệu bài viết lúc này. Vui lòng thử lại sau." },
+            { "key": "blog_retry_label", "valueType": 0, "stringData": "Thử tải lại" },
+            { "key": "blog_not_found_badge", "valueType": 0, "stringData": "404 · Không tìm thấy nội dung" },
+            { "key": "blog_not_found_title", "valueType": 0, "stringData": "Không tìm thấy bài viết hoặc danh mục" },
+            { "key": "blog_not_found_message", "valueType": 0, "stringData": "Nội dung bạn đang tìm kiếm không tồn tại hoặc đã được gỡ bỏ." },
+            { "key": "blog_back_home_label", "valueType": 0, "stringData": "Về trang chủ" },
+            { "key": "blog_back_blog_label", "valueType": 0, "stringData": "Xem tất cả bài viết" },
+            { "key": "blog_read_more_label", "valueType": 0, "stringData": "Đọc chi tiết" },
+            { "key": "blog_pagination_prev_label", "valueType": 0, "stringData": "Trước" },
+            { "key": "blog_pagination_next_label", "valueType": 0, "stringData": "Sau" },
+            {
+              "key": "blog_categories",
+              "valueType": 9,
+              "arrayObject": [
+                {
+                  "_id": { "valueType": 0, "stringData": "cat-bao-gia" },
+                  "parentId": { "valueType": 0, "stringData": "" },
+                  "order": { "valueType": 1, "numberData": 1 },
+                  "name": { "valueType": 0, "stringData": "Báo giá" },
+                  "slug": { "valueType": 0, "stringData": "bao-gia" },
+                  "description": { "valueType": 0, "stringData": "Bảng đơn giá gia công, lắp đặt cửa nhôm Xingfa, nhôm Slim và phụ kiện chính hãng." },
+                  "path": { "valueType": 3, "urlData": "/blog/category/bao-gia" },
+                  "url": { "valueType": 3, "urlData": "" }
+                },
+                {
+                  "_id": { "valueType": 0, "stringData": "cat-kinh-nghiem" },
+                  "parentId": { "valueType": 0, "stringData": "" },
+                  "order": { "valueType": 1, "numberData": 2 },
+                  "name": { "valueType": 0, "stringData": "Kinh nghiệm" },
+                  "slug": { "valueType": 0, "stringData": "kinh-nghiem" },
+                  "description": { "valueType": 0, "stringData": "Hướng dẫn phân biệt vật tư thật giả, kiểm tra độ dày profile nhôm và phụ kiện." },
+                  "path": { "valueType": 3, "urlData": "/blog/category/kinh-nghiem" },
+                  "url": { "valueType": 3, "urlData": "" }
+                },
+                {
+                  "_id": { "valueType": 0, "stringData": "cat-ky-thuat" },
+                  "parentId": { "valueType": 0, "stringData": "" },
+                  "order": { "valueType": 1, "numberData": 3 },
+                  "name": { "valueType": 0, "stringData": "Kỹ thuật" },
+                  "slug": { "valueType": 0, "stringData": "ky-thuat" },
+                  "description": { "valueType": 0, "stringData": "Kỹ thuật ép góc CNC, bắn keo silicone trung tính và hệ gioăng EPDM chống thấm." },
+                  "path": { "valueType": 3, "urlData": "/blog/category/ky-thuat" },
+                  "url": { "valueType": 3, "urlData": "" }
+                },
+                {
+                  "_id": { "valueType": 0, "stringData": "cat-tu-van" },
+                  "parentId": { "valueType": 0, "stringData": "" },
+                  "order": { "valueType": 1, "numberData": 4 },
+                  "name": { "valueType": 0, "stringData": "Tư vấn" },
+                  "slug": { "valueType": 0, "stringData": "tu-van" },
+                  "description": { "valueType": 0, "stringData": "Tư vấn lựa chọn hệ cửa phù hợp cho nhà phố, biệt thự, văn phòng và chung cư." },
+                  "path": { "valueType": 3, "urlData": "/blog/category/tu-van" },
+                  "url": { "valueType": 3, "urlData": "" }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_name": "BlogCategory",
+      "path": "/blog/category/:slug",
+      "layouts": [
+        {
+          "layout_name": "BlogCategory",
+          "data_fields": [
+            { "key": "blog_category_empty_text", "valueType": 0, "stringData": "Chưa có bài viết nào trong danh mục này." },
+            { "key": "blog_category_back_label", "valueType": 0, "stringData": "Tất cả bài viết" }
+          ]
+        }
+      ]
+    },
+    {
+      "page_name": "BlogPost",
+      "path": "/blog/:slug",
+      "layouts": [
+        {
+          "layout_name": "BlogPost",
+          "data_fields": [
+            { "key": "blog_post_badge", "valueType": 0, "stringData": "Cẩm nang kỹ thuật PDTeam" },
+            { "key": "blog_post_published_label", "valueType": 0, "stringData": "Ngày đăng:" },
+            { "key": "blog_post_updated_label", "valueType": 0, "stringData": "Cập nhật:" },
+            { "key": "blog_post_views_label", "valueType": 0, "stringData": "lượt xem" },
+            { "key": "blog_post_tags_label", "valueType": 0, "stringData": "Từ khóa:" },
+            { "key": "blog_post_related_title", "valueType": 0, "stringData": "Bài viết liên quan" },
+            { "key": "blog_post_cta_title", "valueType": 0, "stringData": "Cần tư vấn thiết kế & báo giá cho công trình của bạn?" },
+            { "key": "blog_post_cta_subtitle", "valueType": 0, "stringData": "Đội ngũ kỹ thuật PDTeam sẵn sàng đo đạc và lên dự toán chi tiết miễn phí." },
+            { "key": "blog_post_cta_button", "valueType": 0, "stringData": "Nhận dự toán" }
+          ]
+        }
+      ]
+    }
+  ]
+}
